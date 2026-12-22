@@ -1,0 +1,134 @@
+[
+ {
+  "file": "conv_batch0.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 226.8
+ },
+ {
+  "file": "conv_batch1.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 111.5
+ },
+ {
+  "file": "conv_s3.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 12.0
+ },
+ {
+  "file": "conv_s3_real.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 6969.0
+ },
+ {
+  "file": "conv_s4.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 6119.2
+ },
+ {
+  "file": "conv_witness.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 5275.7
+ },
+ {
+  "file": "cyclic_basic.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 2.9
+ },
+ {
+  "file": "cyclic_mathlib.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 17.3
+ },
+ {
+  "file": "digits_rests.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 8727.8
+ },
+ {
+  "file": "first_full_digit.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 8.3
+ },
+ {
+  "file": "midy_telescope.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 1.1
+ },
+ {
+  "file": "probe_analytic.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 36.8
+ },
+ {
+  "file": "theorem_12jj.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 27.9
+ },
+ {
+  "file": "theorem_12kk.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 43.5
+ },
+ {
+  "file": "witness_hminus.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 420.8
+ },
+ {
+  "file": "witness_hminus2.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 182.8
+ },
+ {
+  "file": "witness_p19.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 47.0
+ },
+ {
+  "file": "witness_p23.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 39.3
+ },
+ {
+  "file": "witness_p7.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 47.8
+ },
+ {
+  "file": "x_13z_int.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 16.0
+ },
+ {
+  "file": "x_alt_finset.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 6.7
+ },
+ {
+  "file": "x_alt_hminus.lean",
+  "status": "OK",
+  "rc": 0,
+  "sec": 10.5
+ }
+]

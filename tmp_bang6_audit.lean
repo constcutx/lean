@@ -1,0 +1,43 @@
+import zsigmondy_bang6
+
+-- Kernel-audit компонента 6: зависимости ключевых деклараций
+#print axioms ZsigmondyBang6.pow_even_odd_sub_one_dvd_eight
+#print axioms ZsigmondyBang6.padicValNat_two_pow_add_one_eq_one
+#print axioms ZsigmondyBang6.two_mul_le_pow_four_sub_two
+#print axioms ZsigmondyBang6.pq_le_pow_of_prime_ne
+#print axioms ZsigmondyBang6.eq_prime_pow_mul_of_dvd_prime_pow_mul
+#print axioms ZsigmondyBang6.exists_primitivePrimeDivisor_prime_pow_mul
+#print axioms ZsigmondyBang6.bang_prime_pow_mul
+#print axioms ZsigmondyBang6.exists_primitivePrimeDivisor_prime_pow_mul_of_ne_twelve
+#print axioms ZsigmondyBang6.exists_primitivePrimeDivisor_prime_pow_mul_of_two_le
+#print axioms ZsigmondyBang6.bang_twelve
+#print axioms ZsigmondyBang6.bang_twenty
+#print axioms ZsigmondyBang6.bang_twentyfour
+#print axioms ZsigmondyBang6.bang_twentyeight
+#print axioms ZsigmondyBang6.bang_forty
+#print axioms ZsigmondyBang6.bang_fortyfour
+#print axioms ZsigmondyBang6.bang_fortyfive
+#print axioms ZsigmondyBang6.bang_fortyeight
+#print axioms ZsigmondyBang6.bang_fiftysix
+#print axioms ZsigmondyBang6.bang_sixtythree
+#print axioms ZsigmondyBang6.bang_seventyfive
+#print axioms ZsigmondyBang6.bang_ninetynine
+#print axioms ZsigmondyBang6.witness_two_twelve_thirteen
+#print axioms ZsigmondyBang6.witness_three_twelve_seventythree
+#print axioms ZsigmondyBang6.witness_two_twenty_fortyone
+#print axioms ZsigmondyBang6.witness_two_twentyfour_twohundredfortyone
+#print axioms ZsigmondyBang6.witness_two_twentyeight_twentynine
+#print axioms ZsigmondyBang6.witness_two_fortyeight_ninetyseven
+#print axioms ZsigmondyBang6.witness_three_fortyfive_onehundredeightyone
+#print axioms ZsigmondyBang6.demo_U_two_two_five
+#print axioms ZsigmondyBang6.demo_v_two_three_four
+#print axioms ZsigmondyBang6.demo_lte_caseB
+#print axioms ZsigmondyBang6.orderOf_two_zmod_thirteen
+#print axioms ZsigmondyBang6.orderOf_three_zmod_seventythree
+#print axioms ZsigmondyBang6.orderOf_two_zmod_fortyone
+#print axioms ZsigmondyBang6.orderOf_two_zmod_twohundredfortyone
+#print axioms ZsigmondyBang6.orderOf_two_zmod_ninetyseven
+#print axioms ZsigmondyBang6.twelve_dvd_thirteen_sub_one
+#print axioms ZsigmondyBang6.twenty_dvd_fortyone_sub_one
+#print axioms ZsigmondyBang6.not_dvd_thirteen_twelve
+#print axioms ZsigmondyBang6.coprime_two_thirteen

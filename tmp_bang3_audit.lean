@@ -1,0 +1,24 @@
+import Mathlib
+import zsigmondy_bang3
+
+-- Kernel-audit компонента 3: зависимости ключевых теорем (только ядро).
+#print axioms ZsigmondyBang3.padicValNat_pow_sub_one_add
+#print axioms ZsigmondyBang3.padicValNat_pow_prime_pow_sub_one
+#print axioms ZsigmondyBang3.padicValNat_geom_sum_eq_one
+#print axioms ZsigmondyBang3.orderOf_eq_prime_pow_of_dvd_geom_sum
+#print axioms ZsigmondyBang3.isPrimitivePrimeDivisor_of_dvd_geom_sum
+#print axioms ZsigmondyBang3.exists_primitivePrimeDivisor_prime_pow
+#print axioms ZsigmondyBang3.exists_primitivePrimeDivisor_prime_pow_of_two_le
+#print axioms ZsigmondyBang3.exists_primitivePrimeDivisor_of_prime_pow
+#print axioms ZsigmondyBang3.witness_three_nine_757
+#print axioms ZsigmondyBang3.witness_two_twentyfive_601
+#print axioms ZsigmondyBang3.witness_two_eightyone_2593
+#print axioms ZsigmondyBang3.witness_two_onehundredtwentyone_727
+#print axioms ZsigmondyBang3.lte_demo_four_nine
+#print axioms ZsigmondyBang3.lte_demo_four_twentyseven
+#print axioms ZsigmondyBang3.lte_demo_twentysix
+#print axioms ZsigmondyBang3.lte_check_four_nine
+#print axioms ZsigmondyBang3.lte_demo_geom_sum
+#print axioms ZsigmondyBang3.bang_nine
+#print axioms ZsigmondyBang3.bang_fortynine
+#print axioms ZsigmondyBang3.bang_sixtyfour

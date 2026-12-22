@@ -1,0 +1,17 @@
+import berndt_pilot10
+
+-- Служебная проба: ключевые декларации кирпича №10 существуют и имеют ожидаемые типы.
+#check BerndtPilot10.EBAssembly_iff_EblockB1
+#check BerndtPilot10.EBlockB8K1_of_EblockB1_b8
+#check BerndtPilot10.EB8_one_iff_EBlockB8K1
+#check BerndtPilot10.main_goals_of_EBAssembly
+#check BerndtPilot10.th3_remainder_of_EBAssembly
+#check BerndtPilot10.h2_val_fortythree
+#check BerndtPilot10.h5_val_fiftynine
+#check BerndtPilot10.EblockB1_b5_fortythree
+#check BerndtPilot10.EblockB1_b10_seventyone
+#check BerndtPilot10.th1_delta_goal_3mod8_fortythree_via_Eblock
+#check BerndtPilot10.th3_delta_goal_seventyone_via_Eblock
+#check BerndtPilot10.delta_ten_fiftynine_via_Eblock
+#check BerndtPilot10.EBAssembly_fortyseven
+#check BerndtPilot10.th3_remainder_seventyone_via_Eblock

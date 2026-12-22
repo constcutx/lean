@@ -1,0 +1,262 @@
+{
+ "files": [
+  {
+   "file": "GIRSTMAIR_DEMO.lean",
+   "sorry": 1,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "conv_batch0.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "conv_batch1.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "conv_s3.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "conv_s3_real.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "conv_s4.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "conv_witness.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "cyclic_basic.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "cyclic_mathlib.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "cyclic_shift_number.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "dft_probe.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "dft_symmetry.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "digits_rests.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "first_full_digit.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "free_digits.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "grams.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "midy_general.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "midy_telescope.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "orbit_classes.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "orbit_expansion.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "orbit_legendre.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "orbit_shift.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "orbit_symmetry.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "theorem_12jj.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "theorem_12kk.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "unfolded_reverse.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "witness_half.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "witness_hminus.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "witness_hminus2.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "witness_more.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "witness_numerator.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "witness_p19.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "witness_p23.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "witness_p7.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "witness_sumhalf.lean",
+   "sorry": 1,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "x_13z_int.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "x_alt_class_number.lean",
+   "sorry": 1,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "x_alt_convolve.lean",
+   "sorry": 1,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "x_alt_finset.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "x_alt_half_pre.lean",
+   "sorry": 1,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "x_alt_hminus.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "x_alt_master.lean",
+   "sorry": 1,
+   "admit": 0,
+   "axiom": 0
+  },
+  {
+   "file": "x_alt_numerator.lean",
+   "sorry": 0,
+   "admit": 0,
+   "axiom": 0
+  }
+ ]
+}

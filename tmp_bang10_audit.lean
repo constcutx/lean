@@ -1,0 +1,34 @@
+import zsigmondy_bang10
+
+-- kernel-audit: все декларации Ш3 должны зависеть только от
+-- [propext, Classical.choice, Quot.sound]
+#print axioms ZsigmondyBang10.multiplicity_eq_padicValInt
+#print axioms ZsigmondyBang10.multiplicity_eq_padicValNat
+#print axioms ZsigmondyBang10.emultiplicity_eq_padicValInt
+#print axioms ZsigmondyBang10.emultiplicity_eq_padicValNat
+#print axioms ZsigmondyBang10.abs_eq_abs_of_pow_eq_pow
+#print axioms ZsigmondyBang10.sub_pow_ne_zero_of_abs_ne
+#print axioms ZsigmondyBang10.padicValInt_prod
+#print axioms ZsigmondyBang10.padicValNat_mono
+#print axioms ZsigmondyBang10.padicValInt_mono
+#print axioms ZsigmondyBang10.padicValInt_pow_sub_pow
+#print axioms ZsigmondyBang10.prime_not_dvd_pow_sub_pow_of_not_dvd_orderOf
+#print axioms ZsigmondyBang10.not_dvd_eval_cyclotomic₂_of_not_dvd_orderOf
+#print axioms ZsigmondyBang10.orderOf_dvd_of_dvd_eval_cyclotomic₂
+#print axioms ZsigmondyBang10.dvd_iff_dvd_of_dvd_eval_cyclotomic₂
+#print axioms ZsigmondyBang10.padicValInt_cyclotomic₂_of_orderOf_eq
+#print axioms ZsigmondyBang10.padicValInt_cyclotomic₂_orderOf
+#print axioms ZsigmondyBang10.padicValInt_cyclotomic₂_pow_mul_orderOf
+#print axioms ZsigmondyBang10.not_dvd_cyclotomic₂_of_ne_pow_padicValNat_mul_orderOf
+#print axioms ZsigmondyBang10.eq_pow_padicValNat_mul_orderOf_of_dvd_eval_cyclotomic₂
+#print axioms ZsigmondyBang10.dvd_eval_cyclotomic₂_iff_eq_pow_padicValNat_mul_orderOf
+#print axioms ZsigmondyBang10.demo_padic_seven
+#print axioms ZsigmondyBang10.demo_padic_seven_one
+#print axioms ZsigmondyBang10.demo_lte_seven
+#print axioms ZsigmondyBang10.demo_not_dvd_sq
+#print axioms ZsigmondyBang10.demo_not_dvd_cyclotomic_two
+#print axioms ZsigmondyBang10.demo_order_dvd
+#print axioms ZsigmondyBang10.demo_orderOf_two_zmod_three
+#print axioms ZsigmondyBang10.demo_pow_mul
+#print axioms ZsigmondyBang10.demo_iff_seven
+#print axioms ZsigmondyBang10.demo_not_dvd_seven_two

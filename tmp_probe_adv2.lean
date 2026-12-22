@@ -1,0 +1,2 @@
+-- tmp_probe_adv2.lean — служебный пробник DELTA-ADV2 (устарел; заменён octal_adv2.lean).
+-- Можно удалить.

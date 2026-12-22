@@ -1,0 +1,21 @@
+import Mathlib
+import zsigmondy_bang2
+
+#print axioms ZsigmondyBang2.isPrimitiveDivisor_iff_forall_dvd
+#print axioms ZsigmondyBang2.modEq_one_of_isPrimitivePrimeDivisor
+#print axioms ZsigmondyBang2.natCast_eq_one_of_isPrimitivePrimeDivisor
+#print axioms ZsigmondyBang2.not_dvd_of_isPrimitivePrimeDivisor
+#print axioms ZsigmondyBang2.coprime_of_isPrimitivePrimeDivisor
+#print axioms ZsigmondyBang2.two_lt_of_isPrimitivePrimeDivisor
+#print axioms ZsigmondyBang2.odd_sq_mod_four
+#print axioms ZsigmondyBang2.pow_add_one_not_pow_two
+#print axioms ZsigmondyBang2.exists_primitivePrimeDivisor_pow_two
+#print axioms ZsigmondyBang2.exists_primitivePrimeDivisor_prime
+#print axioms ZsigmondyBang2.exists_primitivePrimeDivisor_of_prime_or_pow_two
+#print axioms ZsigmondyBang2.isPrimitiveDivisor_five_four_thirteen
+#print axioms ZsigmondyBang2.witness_two_thirty_two_65537
+#check @ZsigmondyBang2.exists_primitivePrimeDivisor_pow_two
+#check @ZsigmondyBang2.exists_primitivePrimeDivisor_prime
+#check @ZsigmondyBang2.modEq_one_of_isPrimitivePrimeDivisor
+#check @ZsigmondyBang2.isPrimitiveDivisor_iff_forall_dvd
+#check @ZsigmondyBang2.not_dvd_of_isPrimitivePrimeDivisor

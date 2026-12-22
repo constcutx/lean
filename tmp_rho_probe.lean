@@ -1,0 +1,25 @@
+import Mathlib
+
+#check @HasSum.even_add_odd
+#check @hasSum_geometric_of_norm_lt_one
+#check @IsCyclic.card_orderOf_eq_totient
+#check @ZMod.isCyclic_units_prime
+#check @ZMod.card_units
+#check @Nat.coprime_pow_left_iff
+#check @Nat.coprime_two_left
+#check @Units.mk0
+#check @orderOf_units
+#check @Nat.totient_eq_mul_prod_factors
+#check @Nat.exists_eq_two_pow_mul_odd
+#check @Nat.totient_prime_pow
+#check @HasSum.mul_left
+#check @HasSum.div_const
+#check @HasSum.add
+#check @Finset.card_bij
+#check @Nat.Prime.even_sub_one
+#check @Odd.not_two_dvd_nat
+#check @IsCyclic.exists_generator
+#check @Nat.totient_lt
+#check @Nat.totient_le
+#check @HasSum.tsum_eq
+#check @HasSum.unique

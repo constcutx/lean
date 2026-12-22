@@ -1,0 +1,39 @@
+import Mathlib
+
+-- N56 probe: availability of lemmas for von Sterneck general q
+
+#check @ArithmeticFunction.mul_apply
+#check @ArithmeticFunction.moebius_apply_prime
+#check @ArithmeticFunction.moebius_apply_prime_pow
+#check @ArithmeticFunction.isMultiplicative_moebius
+#check @ArithmeticFunction.IsMultiplicative.mul
+#check @ArithmeticFunction.IsMultiplicative.eq_iff_eq_on_prime_powers
+#check @ArithmeticFunction.IsMultiplicative.multiplicative_factorization
+#check @ArithmeticFunction.mul_comm
+#check @Nat.gcd_mul_gcd_of_coprime_of_mul_eq_mul
+#check @Nat.totient_prime_pow
+#check @Nat.totient_prime_pow_succ
+#check @Nat.divisors_prime_pow
+#check @Nat.dvd_prime_pow
+#check @Nat.totient_mul
+#check @Nat.totient_pos
+#check @Nat.totient_eq_zero
+#check @Nat.div_mul_div_comm
+#check @Nat.Coprime.divisors_mul
+#check @Nat.Coprime.mul_dvd_of_dvd_of_dvd
+#check @Nat.dvd_of_dvd_mul_left
+#check @Nat.dvd_of_dvd_mul_right
+#check @Nat.gcd_eq_left
+#check @Nat.gcd_eq_right
+#check @Nat.div_dvd_of_dvd
+#check @Int.mul_ediv_cancel
+#check @Int.mul_ediv_cancel_left
+#check @Int.ediv_eq_of_eq_mul_right
+#check @Int.mul_ediv_assoc
+#check @Nat.Coprime.coprime_dvd_left
+#check @Nat.Coprime.coprime_dvd_right
+#check @Nat.Prime.coprime_iff_not_dvd
+#check @Nat.Coprime.pow_left
+#check @Nat.Coprime.pow_right
+#check @ArithmeticFunction.map_zero
+#check @ArithmeticFunction.ext

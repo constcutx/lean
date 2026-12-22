@@ -1,0 +1,5 @@
+-- ВРЕМЕННЫЙ probe-файл (проверка имён лемм mathlib для dft_symmetry.lean).
+-- Содержимое более не нужно — файл можно удалить.
+-- Результаты проверки: map_sum/map_pow/map_mul применимы к (starRingEnd ℂ);
+-- normSq/нормSq-леммы живут в namespace Complex (Complex.normSq, ...);
+-- conj — scoped-нотация (open scoped ComplexConjugate).

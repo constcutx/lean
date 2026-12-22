@@ -1,0 +1,33 @@
+import zsigmondy_bang11
+
+-- kernel-audit: все декларации Ш4 должны зависеть только от
+-- [propext, Classical.choice, Quot.sound]
+#print axioms ZsigmondyBang11.intCast_eval_cyclotomic₂_real
+#print axioms ZsigmondyBang11.sub_pow_totient_lt_eval_cyclotomic₂_real
+#print axioms ZsigmondyBang11.sub_pow_totient_le_eval_cyclotomic₂_real
+#print axioms ZsigmondyBang11.eval_cyclotomic₂_lt_add_pow_totient_real
+#print axioms ZsigmondyBang11.eval_cyclotomic₂_le_add_pow_totient_real
+#print axioms ZsigmondyBang11.eval_cyclotomic₂_pos_real
+#print axioms ZsigmondyBang11.sub_pow_totient_lt_eval_cyclotomic₂_int
+#print axioms ZsigmondyBang11.sub_pow_totient_le_eval_cyclotomic₂_int
+#print axioms ZsigmondyBang11.eval_cyclotomic₂_pos_int
+#print axioms ZsigmondyBang11.eval_cyclotomic₂_lt_add_pow_totient_int
+#print axioms ZsigmondyBang11.eval_cyclotomic₂_le_add_pow_totient_int
+#print axioms ZsigmondyBang11.one_lt_eval_cyclotomic₂_int
+#print axioms ZsigmondyBang11.ne_one_eval_cyclotomic₂_int
+#print axioms ZsigmondyBang11.two_le_eval_cyclotomic₂_int
+#print axioms ZsigmondyBang11.two_pow_totient_le_eval_cyclotomic₂_int
+#print axioms ZsigmondyBang11.demo_pos_six
+#print axioms ZsigmondyBang11.demo_pos_real_six
+#print axioms ZsigmondyBang11.demo_one_lt_five
+#print axioms ZsigmondyBang11.demo_ne_one_six
+#print axioms ZsigmondyBang11.demo_two_le_eight
+#print axioms ZsigmondyBang11.demo_lower_lt_three_two
+#print axioms ZsigmondyBang11.demo_lower_le_six_three_one
+#print axioms ZsigmondyBang11.demo_upper_lt_six_three_one
+#print axioms ZsigmondyBang11.demo_upper_le_twelve_three_two
+#print axioms ZsigmondyBang11.demo_lower_lt_real_five
+#print axioms ZsigmondyBang11.demo_two_pow_le_five_three_one
+#print axioms ZsigmondyBang11.demo_sandwich_twelve
+#print axioms ZsigmondyBang11.demo_value_three_two
+#print axioms ZsigmondyBang11.demo_value_twelve_three_two

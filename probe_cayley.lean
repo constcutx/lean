@@ -1,0 +1,6 @@
+-- probe_cayley.lean — ВРЕМЕННЫЙ probe-файл (проверка имён/приёмов mathlib
+-- для cayley_spectrum.lean: decide на ZMod, conj stdAddChar через Circle,
+-- stdAddChar_coe → exp, тригонометрия пары exp(i(π∓x)), нормы/π-границы,
+-- DFT-мост ZMod.dft).
+-- Содержимое более не нужно — все приёмы перенесены в cayley_spectrum.lean,
+-- файл можно удалить.
